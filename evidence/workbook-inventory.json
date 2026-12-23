@@ -1,0 +1,31 @@
+[
+  {
+    "source": "Lab Exercise M5 - US Births Exploration Assignment.pbix",
+    "pages": [
+      {
+        "name": "Executive Overview",
+        "visual_count": 5
+      },
+      {
+        "name": "Slicers Dashboard",
+        "visual_count": 8
+      },
+      {
+        "name": "Births by Geographic Location",
+        "visual_count": 2
+      },
+      {
+        "name": "Education Level Analysis",
+        "visual_count": 3
+      },
+      {
+        "name": "Age vs Education",
+        "visual_count": 1
+      },
+      {
+        "name": "Birth Weight vs Education",
+        "visual_count": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "aggregate_rows": 5496,
+  "years": {
+    "2016": {
+      "reported_births": 3945853,
+      "weighted_avg_age": 28.71,
+      "weighted_avg_weight_g": 3266.85
+    },
+    "2017": {
+      "reported_births": 3855479,
+      "weighted_avg_age": 28.85,
+      "weighted_avg_weight_g": 3262.11
+    },
+    "2018": {
+      "reported_births": 3791707,
+      "weighted_avg_age": 29.01,
+      "weighted_avg_weight_g": 3261.62
+    },
+    "2019": {
+      "reported_births": 3747531,
+      "weighted_avg_age": 29.11,
+      "weighted_avg_weight_g": 3254.3
+    },
+    "2020": {
+      "reported_births": 3613633,
+      "weighted_avg_age": 29.22,
+      "weighted_avg_weight_g": 3255.68
+    },
+    "2021": {
+      "reported_births": 3664277,
+      "weighted_avg_age": 29.41,
+      "weighted_avg_weight_g": 3249.81
+    }
+  },
+  "states_or_areas": 51
+}
